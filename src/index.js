@@ -1,4 +1,4 @@
-import { createContent } from "./section1";
+import { createContent } from "./content";
 
 createContent();
 
