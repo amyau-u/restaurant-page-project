@@ -1,5 +1,9 @@
-import { createContent } from "./content";
+import { createHeader, createHome, createFooter } from "./home";
+import { createMenu } from "./menu";
 
-createContent();
+createHeader();
+createHome();
+createFooter()
+createMenu();
 
 console.log("Pokemon Cafe :D")
