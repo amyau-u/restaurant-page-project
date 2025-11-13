@@ -1,3 +1,4 @@
+// webpack.config.js
 const path = require("path");
 const HtmlWebpackPlugin = require("html-webpack-plugin");
 
@@ -11,11 +12,13 @@ module.exports = {
   },
   devtool: "eval-source-map",
   devServer: {
-    watchFiles: ["./src/index.html"],
+    static: "./dist",
+    watchFiles: ["./src/**/*"], 
+    hot: true,                 
   },
   plugins: [
     new HtmlWebpackPlugin({
-      index: "./src/index.html",
+      template: "./src/template.html",
     }),
   ],
   module: {
