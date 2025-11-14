@@ -27,6 +27,7 @@ body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+  overflow-x: hidden;
 }
 
 img, picture, video, canvas, svg {
@@ -139,7 +140,6 @@ button:hover {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 0.5rem;
 }
 
 .welcome-desc {
@@ -170,6 +170,8 @@ button:hover {
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
+    width: 100%;
+    overflow-x: hidden;
 }
 
 .menu {
@@ -213,6 +215,7 @@ h4 {
 .dessertsFoodContainer,
 .iceCreamFoodContainer,
 .drinksFoodContainer {
+    box-sizing: border-box;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -318,7 +321,8 @@ footer {
     width: 100vw;
     display: flex;
     justify-content: space-between;
-    padding: 1rem 2rem;
+    padding: 0.5rem 2rem;
+    font-size: 0.75rem;
 }
 
 .contact {
@@ -346,7 +350,7 @@ li {
 a {
     text-decoration: none;
     color: white;
-    font-size: 1.5rem;
+    font-size: 1rem;
 }
 
 span {
