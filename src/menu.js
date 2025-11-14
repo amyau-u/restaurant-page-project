@@ -1,17 +1,17 @@
 function createMenu() {   
 
-    const mainHome = document.querySelector(".home");
+    const content = document.querySelector(".content");
 
    //------- SECTION 3 -------
 
     const section3 = document.createElement("div");
-    section3.classList.add("section3");
+    section3.classList.add("menu-page");
     const menu = document.createElement("div");
     menu.classList.add("menu");
     const menuTitle = document.createElement("h3");
     menuTitle.textContent = "Our Menu";
 
-    mainHome.appendChild(section3);
+    content.appendChild(section3);
     section3.appendChild(menu);
     menu.appendChild(menuTitle);
 
@@ -749,6 +749,8 @@ function createMenu() {
             "A frosty shake practically overflowing with ice cream and fruit."
         ) 
     );
+
+    return menu;
 }
 
 export { createMenu };
