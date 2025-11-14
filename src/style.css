@@ -1,3 +1,10 @@
+.montserrat {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
 *, *::before, *::after {
   box-sizing: border-box;
 }
@@ -15,6 +22,11 @@
 body {
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
+  background-color: oklch(78.892% 0.00009 271.152);
+  font-family: "Montserrat", "Helvetica", sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
 img, picture, video, canvas, svg {
@@ -43,8 +55,303 @@ h1, h2, h3, h4, h5, h6 {
 
 header {
     display: flex;
+    justify-content: space-between;
+    padding: 0.25rem 1.5rem 0.25rem 0.5rem;
+    background-color: oklch(100% 0.00011 271.152);
+    width: 100vw;
 }
 
 .logo {
     display: flex;
+    height: 4rem;
 }
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+button {
+    background-color: transparent;
+    color: oklch(41.283% 0.00005 271.152 / 0.786);
+    border-radius: 2px;
+    border: 1px solid oklch(64.341% 0.00007 271.152 / 0.786);
+    padding: 0.25rem 0.5rem;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+}
+
+button:hover {
+    background-color: oklch(41.283% 0.00005 271.152 / 0.786);
+    color: white;
+    cursor: pointer;
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    background-color: oklch(41.005% 0.00395 197.653);
+    color: white;
+}
+
+.home {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(assets/images/aaron-boucicault-7I3bwxOyJJg-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+}
+
+.home-wrapper {
+    background-color: oklch(42.761% 0.00005 271.152 / 0.850);
+    width: 100%;
+}
+
+.section1 {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    height: 15%;
+    width: 100%;
+    padding: 2rem;
+    text-align: center;
+}
+
+.banner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.welcome-desc {
+    font-size: 1.25rem;
+    font-weight: 400;
+}
+
+.section2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height: fit-content;
+    width: 100%;
+    padding-bottom: 3rem;
+    text-align: center;
+    gap: 1rem;
+}
+
+.section2 > p {
+    padding: 0rem 2rem 0rem 2rem;
+    max-width: 600px;
+}
+
+.menu-page {
+    background-image: url(assets/images/tamara-malaniy-gdiNvl_hvso-unsplash.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.menu {
+    padding: 3rem;
+}
+
+.menu > h3 {
+    text-align: center;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: oklch(34.458% 0.00004 271.152 / 0.85);
+}
+
+h4 {
+    font-weight: 400;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    margin: 2rem 0rem;
+    color: oklch(34.458% 0.00004 271.152 / 0.85);
+}
+
+.sandwich,
+.sushi,
+.apps,
+.mains,
+.sides,
+.desserts,
+.iceCream,
+.drinks {
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+}
+
+.sandwichFoodContainer,
+.sushiFoodContainer,
+.appsFoodContainer,
+.mainsFoodContainer,
+.sidesFoodContainer,
+.dessertsFoodContainer,
+.iceCreamFoodContainer,
+.drinksFoodContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    gap: 0.5rem;
+    padding: 1.25rem;
+    background-color: oklch(54.863% 0.00006 271.152 / 0.697);
+}
+
+.item-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    max-width: 250px;
+    height: 300px;
+    padding: 2rem;
+    background-color: oklch(34.458% 0.00004 271.152 / 0.85);
+}
+
+.item-container > img {
+    height: 5rem;
+    width: fit-content;
+}
+
+.item-container:hover {
+    background-color: oklch(27.685% 0.00003 271.152 / 0.915);
+}
+
+.item-title {
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.item-desc {
+    font-size: 0.75rem;
+    text-align: center;
+}
+
+.store-page {
+    background-image: url(assets/images/cory-bjork-F7hFF0ZX5b8-unsplash.jpg);
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+}
+
+.store-wrapper {
+    background-color: oklch(42.761% 0.00005 271.152 / 0.850);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 3rem;
+}
+
+.location-title,
+.opening-title {
+    color: white;
+    margin: 0;
+}
+
+.location {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    min-height: 100%;
+    text-align: left;
+    padding: 3rem;
+    gap: 1rem;
+}
+
+.opening-hours {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem;
+    gap: 1rem;
+}
+
+.opening-wrapper {
+    width: 100%;
+    text-align: left;
+}
+
+.opening-times {
+    display: flex;
+    justify-content: space-between;
+    gap: 3.5rem;
+}
+
+footer {
+    background-color: oklch(30.919% 0.00004 271.152);
+    color: white;
+    width: 100vw;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    width: 50vw;
+}
+
+.tele {
+    display: flex;
+    gap: 1rem;
+}
+
+
+ul {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.5rem;
+}
+
+span {
+    align-self: center;
+}
+
+
+

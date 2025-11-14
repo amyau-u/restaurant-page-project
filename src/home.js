@@ -13,13 +13,16 @@ function createHome() {
     section1.classList.add("section1");
     const banner = document.createElement("div");
     banner.classList.add("banner");
-    const welcome = document.createElement("h2");
+    const welcome = document.createElement("h1");
     welcome.classList.add("welcome");
-    welcome.textContent = "Welcome to Seabreeze Café — Paldea’s Freshest Flavors"
+    welcome.textContent = "Welcome to Seabreeze Café"
+    const welcomeDesc = document.createElement("h3");
+    welcomeDesc.classList.add("welcome-desc");
+    welcomeDesc.textContent = "Paldea’s Freshest Flavors";
 
-    mainHome.appendChild(section1);
     section1.appendChild(banner);
     banner.appendChild(welcome);
+    banner.appendChild(welcomeDesc);
 
     //------- SECTION 2 -------
 
@@ -34,11 +37,18 @@ function createHome() {
     const desc3 = document.createElement("p");
     desc3.textContent = "Step inside, savor the breeze, and explore a full menu of Paldea’s best culinary delights.";
 
-    mainHome.appendChild(section2);
     section2.appendChild(story);
     section2.appendChild(desc1);
     section2.appendChild(desc2);
     section2.appendChild(desc3);
+
+
+    const homeWrapper = document.createElement("div");
+    homeWrapper.classList.add("home-wrapper");
+
+    homeWrapper.appendChild(section1);
+    homeWrapper.appendChild(section2);
+    mainHome.appendChild(homeWrapper);
 
     return home;
 }

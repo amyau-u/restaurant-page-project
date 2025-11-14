@@ -28,35 +28,55 @@ function createStorePage() {
 
     storePage.appendChild(openingHours);
     openingHours.appendChild(openingTitle);
+
+    const openingWrapper = document.createElement("div");
+    openingWrapper.classList.add("opening-wrapper");
+    openingHours.appendChild(openingWrapper)
     
     function addOpenHours(day, time) {
-        const openP = document.createElement("p");
-        openP.textContent = day + " " + time;
+        const openingTimes = document.createElement("div");
+        openingTimes.classList.add("opening-times")
 
-        return openP;
+        const openP = document.createElement("p");
+        openP.textContent = day;
+
+        const openTime = document.createElement("p");
+        openTime.textContent = time;
+
+        openingTimes.appendChild(openP);
+        openingTimes.appendChild(openTime);
+
+        return openingTimes;
     }
 
-    openingHours.appendChild(
-        addOpenHours("Mon", "CLOSED")
+    openingWrapper.appendChild(
+        addOpenHours("Monday", "CLOSED")
     );
-    openingHours.appendChild(
-        addOpenHours("Tue", "14:00 - 20:00")
+    openingWrapper.appendChild(
+        addOpenHours("Tuesday", "14:00 - 20:00")
     );
-    openingHours.appendChild(
-        addOpenHours("Wed", "14:00 - 20:00")
+    openingWrapper.appendChild(
+        addOpenHours("Wednesday", "14:00 - 20:00")
     );
-    openingHours.appendChild(
-        addOpenHours("Thu", "12:00 - 20:00")
+    openingWrapper.appendChild(
+        addOpenHours("Thursday", "12:00 - 20:00")
     );
-    openingHours.appendChild(
-        addOpenHours("Fri", "12:00 - 20:00")
+    openingWrapper.appendChild(
+        addOpenHours("Friday", "12:00 - 20:00")
     );
-    openingHours.appendChild(
-        addOpenHours("Sat", "14:00 - 23:30")
+    openingWrapper.appendChild(
+        addOpenHours("Saturday", "14:00 - 23:30")
     );
-    openingHours.appendChild(
-        addOpenHours("Sun", "14:00 - 23:30")
+    openingWrapper.appendChild(
+        addOpenHours("Sunday", "14:00 - 23:30")
     );
+
+    const storeWrapper = document.createElement("div");
+    storeWrapper.classList.add("store-wrapper");
+
+    storeWrapper.appendChild(location);
+    storeWrapper.appendChild(openingHours);
+    storePage.appendChild(storeWrapper);
 
     return storePage;
 

@@ -24,7 +24,7 @@ const storeButton = document.querySelector(".store-button");
 
 homeButton.addEventListener("click", () => {
     clearContent();
-    homePage.style.display = "block";
+    homePage.style.display = "flex";
 });
 
 menuButton.addEventListener("click", () => {
@@ -34,5 +34,5 @@ menuButton.addEventListener("click", () => {
 
 storeButton.addEventListener("click", () => {
     clearContent();
-    storePage.style.display = "block";
+    storePage.style.display = "flex";
 });
